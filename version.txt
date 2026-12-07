@@ -1,7 +1,7 @@
 # BCPlus 업데이트 정보 (# 줄은 무시). key=value 형식.
 # url 은 "최신 릴리스"로 고정 — 앞으로 ver 과 sig 만 바꾸면 됩니다.
-ver=0.2.55
+ver=0.2.57
 url=https://github.com/jungbc95/BCPLUS/releases/latest/download/BCPlus.dll
-sig=BBGP55D2ZDP37WH4LPR6FPE339VYTD3NEXCUVBEMYGBQFYNAY4XLSWSCLYRM47FC5TR5Y6ZRCHMQE3N5K99DJ649YTGSCLGZDKDCNXJ
-msg=C:\BCPlus 의 이전 버전 DLL 을 자동으로 정리합니다.
+sig=88XZ4VCDPUWE4MRYB2HR9CSRPRY9J4JH2ZF2SRXGY5JB723TXCDHAE5P6LW88TJ44YBE2DD68PCUTBC5TZAHRZGHBPSSRTKBMY7FNB2
+msg=CADR(모든 도면 닫기)를 원본처럼 창으로 바꿨습니다. MPL 특정 레이어 뷰포트·사각형 출력 수정.
 msg=[업데이트 받기]를 누른 뒤 AutoCAD 를 다시 켜면 적용됩니다.
