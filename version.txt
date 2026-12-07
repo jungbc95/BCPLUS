@@ -1,4 +1,6 @@
-# 첫 줄은 최신 버전, 그 아래 줄은 안내문입니다. (이 # 줄은 무시됨)
-0.2.51
-업데이트 알림 기능이 추가되었습니다.
-[받는 곳 열기]를 눌러 새 버전을 내려받으십시오.
+# BCPlus 업데이트 정보 (# 줄은 무시). key=value 형식.
+ver=0.2.52
+url=https://github.com/jungbc95/BCPLUS/releases/download/v0.2.52/BCPlus_v0.2.52.dll
+sig=74HGGH397L7H8BX4AC482AGCRBJ45LLTTAWVN2SNRKR73QVP9SX2RGQUX98JY72KSDK36P8A6K572TPGR75RGBC89YPFV2PNU4E7VSA
+msg=자동 업데이트 기능이 추가되었습니다. [업데이트 받기]를 누르면 새 버전을 받아 적용합니다.
+
