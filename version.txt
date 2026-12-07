@@ -3,4 +3,4 @@
 ver=0.2.54
 url=https://github.com/jungbc95/BCPLUS/releases/latest/download/BCPlus.dll
 sig=HKLTNW4T4J82UWFEZ9N78NGY8ACEHGSU4NQR3C58PKKKVCRZASXNNATJU2LVWBDMV3UB7GUF3H5U977CXBQADTEXV3FTEUKWC4PH8W2
-msg=자동 업데이트 시험 버전입니다. [업데이트 받기]를 누른 뒤 AutoCAD 를 다시 켜면 적용됩니다.
+msg=[업데이트 받기]를 누른 뒤 AutoCAD 를 다시 켜면 적용됩니다.
