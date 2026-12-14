@@ -1,13 +1,14 @@
 # BCPlus 업데이트 정보 (# 줄은 무시). key=value 형식.
 # url 은 "최신 릴리스"로 고정 — 새 버전 낼 때 ver 과 sig 만 바꾸면 됩니다.
-ver=0.2.61
+ver=0.2.62
 url=https://github.com/jungbc95/BCPLUS/releases/latest/download/BCPlus.dll
-sig=KTASBH99TV9K66RHLDL9VLQYHCGANKMKAW7VDWFSDTCYB4G2XTR84VDWDZGNRKGVQFYFG447QGJ89K2BFM3JFC5LKQ6YHHVBB2BCF8J
-msg=업데이트 알림·공지 창이 안내 문구 길이에 맞춰 커지도록 수정 (긴 문구가 잘리던 문제). 설치 zip 안의 한글 파일 이름 깨짐 수정.
+sig=ZVG4YMVBZ4XAVS3LJKZ3UEKPJXMLUXM9Y2NLUUU2GYJ288HGWXR2LKS8HBSDYY78B93XZPUJZWNX5BXB5KE6ALGA3LZ2RA2F57R4NAJ
+msg=새 기능: DTC 도면 목록표를 도움말대로 새로 만들었습니다 (도곽 등록, 정렬, 엑셀·도면 표, 여러 도면). [업데이트 받기] 후 AutoCAD 를 다시 켜면 적용됩니다.
 #
 # ── 공지 (0.2.58 이상) ── 새 버전 없이 공지만 띄울 때: 아래 줄 앞의 # 을 지우고 내용을 씀 (여러 줄 가능)
 #    내용이 바뀌면 PC 마다 한 번 뜸. 안 띄우려면 다시 # 을 붙이거나 줄을 지움
 #notice=여기에 공지 내용
 #notice=둘째 줄
 #noticeurl=https://github.com/jungbc95/BCPLUS
+
 
