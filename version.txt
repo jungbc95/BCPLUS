@@ -7,7 +7,7 @@ msg=MPL(다중 플롯): AutoCAD 를 다시 켜면 출력 목록이 비어서 시
 #
 # ── 공지 (0.2.58 이상) ── 새 버전 없이 공지만 띄울 때: 아래 줄 앞의 # 을 지우고 내용을 씀 (여러 줄 가능)
 #    내용이 바뀌면 PC 마다 한 번 뜸. 안 띄우려면 다시 # 을 붙이거나 줄을 지움
-notice=아 집가고 싶다~
+#notice=
 #notice=둘째 줄
 #noticeurl=https://github.com/jungbc95/BCPLUS
 
