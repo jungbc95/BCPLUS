@@ -1,14 +1,15 @@
 # BCPlus 업데이트 정보 (# 줄은 무시). key=value 형식.
 # url 은 "최신 릴리스"로 고정 — 새 버전 낼 때 ver 과 sig 만 바꾸면 됩니다.
-ver=0.2.74
+ver=0.2.76
 url=https://github.com/jungbc95/BCPLUS/releases/latest/download/BCPlus.dll
-sig=2MWAYW2XS2E9DFYWWCSSEFFFH6HGQLALDS4R3RX83GSRW7TV2JWRPB72BVAY2X8NEAFWTD3UUNZGJL6J7W88BP343D97ZEPK7HZ7NE2
-msg=수정III 나머지 명령(Offset·참조·숨기기·선종류·해치) 새로 작성.
+sig=BM28627CEUJ4GF4WSC5MWRXDBTGTQYY2YA6GYM8SS9GMPG4VVNDEVNZJ3RPFCTLDCB2LXWH4DQ7JQG43RLRU8WA5CWHSHCYUL5BSJ9J
+msg=레이어 명령 30여 개 명세 기준으로 새로 작성.
 #
 # ── 공지 (0.2.58 이상) ── 새 버전 없이 공지만 띄울 때: 아래 줄 앞의 # 을 지우고 내용을 씀 (여러 줄 가능)
 #    내용이 바뀌면 PC 마다 한 번 뜸. 안 띄우려면 다시 # 을 붙이거나 줄을 지움
 #notice=
 #notice=둘째 줄
 #noticeurl=https://github.com/jungbc95/BCPLUS
+
 
 
