@@ -1,9 +1,9 @@
 # BCPlus 업데이트 정보 (# 줄은 무시). key=value 형식.
 # url 은 "최신 릴리스"로 고정 — 새 버전 낼 때 ver 과 sig 만 바꾸면 됩니다.
-ver=0.2.82
+ver=0.2.87
 url=https://github.com/jungbc95/BCPLUS/releases/latest/download/BCPlus.dll
-sig=BE786WD2E982YLM8R7PR4QESNCEPRAW3W433KNSW2CHVPWBCQATUJWHACFH9S2SXBSY3WHWGUDU95L67W5ZM2EAT72VQ83BAEZHWRSJ
-msg=명령 창 글자 잘림 정리, 새 아이콘, 다중 플롯 창 정리와 용지 미리보기 등 화면 개선.
+sig=24EJSXAN36K8LMFZL5CLDDNFZWR2NQ4UBHCDGVLT8CGSYXCZ7VED64ZVEK82DJL4ELCC59XEHYUWYJ3BT6FW8PSUB3J8WR9AUBZ8RH2
+msg=간략하던 명령 10개를 새로 만들었습니다(TBE, TBRE, MTBO, FNTN, CTAE, RCE, CL, EDITCMD, DSEM, DRST). 표 밖을 찍으면 나던 엑셀 업데이트 오류를 고치고 도움말을 갱신했습니다.
 #
 # ── 공지 (0.2.58 이상) ── 새 버전 없이 공지만 띄울 때: 아래 줄 앞의 # 을 지우고 내용을 씀 (여러 줄 가능)
 #    내용이 바뀌면 PC 마다 한 번 뜸. 안 띄우려면 다시 # 을 붙이거나 줄을 지움
