@@ -1,9 +1,9 @@
 # BCPlus 업데이트 정보 (# 줄은 무시). key=value 형식.
 # url 은 "최신 릴리스"로 고정 — 새 버전 낼 때 ver 과 sig 만 바꾸면 됩니다.
-ver=0.2.94
+ver=0.2.96
 url=https://github.com/jungbc95/BCPLUS/releases/latest/download/BCPlus.dll
-sig=6WR82XCP9DY7B7PZCMGACHG4KGRNFWKCFPLZ2N3Z92AFLA6CCRH3CBDSJREWBPJHM83D47WRDEEP6C3F5QYMGTMUFG4AQZQ5LXMLFBS
-msg=도곽 내 특정 범위 객체 삭제(ESET): 범위 경계에 걸친 솔리드·그라데이션 해치도 지웁니다. 범위를 통째로 덮는 배경 해치는 남깁니다. 0.2.93 부터: DIVD·TBRE 에서 도곽 경계에 걸친 솔리드 해치가 빠지던 오류를 고쳤습니다. 0.2.92 부터: DIVD 에서 여러 도곽에 걸친 평면도가 빠지던 오류, 참조 도면에 깨진 XCLIP 이 있으면 외부참조 결합이 실패하던 오류도 고쳤습니다.
+sig=8J3PHMEJXLUZUAAFUFWYSRGUD5SF2A3GJ4ZLC4UCXQUXH6TUVULS6G3X7NKXJ6R48R2L9GSCSXDCUR4S869ZK799J6E22M9UP2Y2M8J
+msg=DIVD 에서 이미 XCLIP 이 걸린 평면도가 도곽대로 잘리지 않던 오류를 고쳤습니다. 0.2.95 부터: 모든 명령의 창 설정을 시험해 오류를 고쳤습니다(DFL·DWIR·LCB 의 Tab 키, REPS·CBL2·RBI·FSB 의 설정 변경 키, 주석 스타일 치수 축척, MDS 병합 중 AutoCAD 가 꺼지던 오류 등). 도움말에 칸마다 처음 값과 바뀌는 것을 표로 넣었습니다(새 도움말은 설치 파일에 들어 있습니다).
 #
 # ── 공지 (0.2.58 이상) ── 새 버전 없이 공지만 띄울 때: 아래 줄 앞의 # 을 지우고 내용을 씀 (여러 줄 가능)
 #    내용이 바뀌면 PC 마다 한 번 뜸. 안 띄우려면 다시 # 을 붙이거나 줄을 지움
