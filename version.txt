@@ -1,9 +1,9 @@
 # BCPlus 업데이트 정보 (# 줄은 무시). key=value 형식.
 # url 은 "최신 릴리스"로 고정 — 새 버전 낼 때 ver 과 sig 만 바꾸면 됩니다.
-ver=0.2.96
+ver=0.2.99
 url=https://github.com/jungbc95/BCPLUS/releases/latest/download/BCPlus.dll
-sig=8J3PHMEJXLUZUAAFUFWYSRGUD5SF2A3GJ4ZLC4UCXQUXH6TUVULS6G3X7NKXJ6R48R2L9GSCSXDCUR4S869ZK799J6E22M9UP2Y2M8J
-msg=DIVD 에서 이미 XCLIP 이 걸린 평면도가 도곽대로 잘리지 않던 오류를 고쳤습니다. 0.2.95 부터: 모든 명령의 창 설정을 시험해 오류를 고쳤습니다(DFL·DWIR·LCB 의 Tab 키, REPS·CBL2·RBI·FSB 의 설정 변경 키, 주석 스타일 치수 축척, MDS 병합 중 AutoCAD 가 꺼지던 오류 등). 도움말에 칸마다 처음 값과 바뀌는 것을 표로 넣었습니다(새 도움말은 설치 파일에 들어 있습니다).
+sig=N3A7TJ6DQJZL7AF4PQBY23HTBX829M6UKT68PD8URB5ZA22NREK9SNAAKAXZHA7UKGM7U2YG9ZGQ6BKE5D9C3HMCUKLY8AJWX3DLD7A
+msg=도면·설정을 저장하는 중에 꺼지거나 실패해도 원래 파일이 남게 했습니다(BRL·MDWG 제외). DIVD수정, CCAD 다중 도면 저장과 MLS 저장 오류도 고쳤습니다.
 #
 # ── 공지 (0.2.58 이상) ── 새 버전 없이 공지만 띄울 때: 아래 줄 앞의 # 을 지우고 내용을 씀 (여러 줄 가능)
 #    내용이 바뀌면 PC 마다 한 번 뜸. 안 띄우려면 다시 # 을 붙이거나 줄을 지움
